@@ -1,0 +1,44 @@
+.ledger-field {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  font-family: var(--mono);
+  font-size: 9px;
+  line-height: 13px;
+  color: #000;
+  user-select: none;
+}
+
+.ledger-field .ledger-row {
+  position: absolute;
+  left: 0;
+  height: 13px;
+  white-space: pre;
+  letter-spacing: 0;
+}
+
+.ledger-field .ledger-item {
+  transition: opacity 0.5s linear;
+}
+
+.ledger-field .ledger-item[data-hot="true"] {
+  transition: none;
+  color: var(--ledger-ink-hot) !important;
+  opacity: 1;
+}
+
+@keyframes ledger-flick {
+  from {
+    opacity: var(--o1, 0.45);
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ledger-field[data-animated="true"] .ledger-item[data-flicker="true"] {
+    animation: ledger-flick var(--d, 6s) ease-in-out var(--dl, 0s) infinite alternate;
+  }
+}

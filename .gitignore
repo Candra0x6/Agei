@@ -1,0 +1,41 @@
+# dependencies
+node_modules
+
+# build output
+.next
+out
+dist
+build
+coverage
+*.tsbuildinfo
+next-env.d.ts
+.turbo
+.vercel
+
+# env (keep the example)
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea
+.vscode
+
+# logs
+*.log
+
+# local scratch
+.scratch/
+
+# Foundry (contracts, later)
+contracts/out
+contracts/cache
+contracts/broadcast
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# local data (embedded PGlite)
+.data/
+.env*

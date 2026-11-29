@@ -1,0 +1,98 @@
+{
+  "chainId": 1983,
+  "gate": "0x9138A9aCc463E9D33490D983472749a223c04A3f",
+  "router": "0x45C75193681048643b7697F5104d0e85A2738eF6",
+  "factory": "0xA77fCB6adD9094279fAF114c052741F3adCD6EC1",
+  "pair": "0xa98aa27F5f4Be2f6d97143379DD5101bF36F26eb",
+  "qusdc": "0x8f63Fcbbc31668d07FC0Bff0bDE911C3EaFf921C",
+  "wqie": "0x2eFAc1d531C0e9650A04aEB45F30df931941C182",
+  "deployTxHash": "0x3d740c078c39268a5c65833a428ff69968d7e1dc22085c2111a5a98387392c83",
+  "deployBlock": 9863775,
+  "deployedAt": "2026-11-20T07:31:36.764Z",
+  "transactions": [
+    {
+      "name": "TestQUSDC",
+      "hash": "0xd141e2a1c4e168bb6d7d71b323e7a070ad89c8d9f0aa3e54b9d459084a2f4992",
+      "address": "0x8f63Fcbbc31668d07FC0Bff0bDE911C3EaFf921C",
+      "block": 9863765
+    },
+    {
+      "name": "TestWQIE",
+      "hash": "0x5c5d9df4997c323a9d37869994ba3b07ce734a519c3f0d221f3d72cfad754b51",
+      "address": "0x2eFAc1d531C0e9650A04aEB45F30df931941C182",
+      "block": 9863766
+    },
+    {
+      "name": "TestV2Factory",
+      "hash": "0xb71cca231e317a74a62454712fdc6fd3bdeb764de0964bf51b083b1eb3d92bdb",
+      "address": "0xA77fCB6adD9094279fAF114c052741F3adCD6EC1",
+      "block": 9863767
+    },
+    {
+      "name": "TestV2Router",
+      "hash": "0x827829566c0d777d67c42ef8364727df714a0cdfe493e8a362ad69cd537e33ed",
+      "address": "0x45C75193681048643b7697F5104d0e85A2738eF6",
+      "block": 9863768
+    },
+    {
+      "name": "TestV2Factory",
+      "hash": "0x1264b733ebb5f8a85ba21dd7aeef81fb43507125949910f574a1c17c8b753172",
+      "address": "0xA77fCB6adD9094279fAF114c052741F3adCD6EC1",
+      "block": 9863769
+    },
+    {
+      "name": "TestWQIE",
+      "hash": "0x9a8d37a3494b99e601dd4727b69a071df8144df543df58e88c33fe5da2b091c0",
+      "address": "0x2eFAc1d531C0e9650A04aEB45F30df931941C182",
+      "block": 9863770
+    },
+    {
+      "name": "TestQUSDC",
+      "hash": "0x81cb451a66ee50e143da0d3037061f154bfe033a86e3a6c641b2b1afc2706487",
+      "address": "0x8f63Fcbbc31668d07FC0Bff0bDE911C3EaFf921C",
+      "block": 9863771
+    },
+    {
+      "name": "TestWQIE",
+      "hash": "0x7f8a5ff2ba805058f7a42167bba3c36482475094a3f2755cb93f229f5c730d94",
+      "address": "0x2eFAc1d531C0e9650A04aEB45F30df931941C182",
+      "block": 9863772
+    },
+    {
+      "name": "TestQUSDC",
+      "hash": "0x5af0521777adc24e0182248381fa2345d3f57baab2189cb600ef92b21322b71b",
+      "address": "0x8f63Fcbbc31668d07FC0Bff0bDE911C3EaFf921C",
+      "block": 9863773
+    },
+    {
+      "name": "TestV2Router",
+      "hash": "0x55ced9ca2143a5dbe0e339840ccc8e42a45cdb6e17827f4384601fc538b31950",
+      "address": "0x45C75193681048643b7697F5104d0e85A2738eF6",
+      "block": 9863774
+    },
+    {
+      "name": "AgeiGate",
+      "hash": "0x3d740c078c39268a5c65833a428ff69968d7e1dc22085c2111a5a98387392c83",
+      "address": "0x9138A9aCc463E9D33490D983472749a223c04A3f",
+      "block": 9863775
+    },
+    {
+      "name": "TestQUSDC",
+      "hash": "0x553857c72d2e589c6fc417884afb8b88020523f124a0344b5562c1a478303a1c",
+      "address": "0x8f63Fcbbc31668d07FC0Bff0bDE911C3EaFf921C",
+      "block": 9863776
+    },
+    {
+      "name": null,
+      "hash": "0xc06fefc3a356225999c8b9d5f3b6fb18b8131de17d7a5916ef43680e811a2926",
+      "address": "0x8c30394213Db5383a0E5139FE8D56ae8125DA552",
+      "block": 9863777
+    },
+    {
+      "name": null,
+      "hash": "0x1773fc7d0ad5cf6998e793c805fccc777ccb13821ac208915a3f292cc2e4f997",
+      "address": "0x48cC7e660E51c798ceF891E8270e75B8c202f981",
+      "block": 9863778
+    }
+  ]
+}

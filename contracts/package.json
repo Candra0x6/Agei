@@ -1,0 +1,12 @@
+{
+  "name": "contracts",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "forge build -j 2",
+    "export-abi": "bash scripts/export-abi.sh",
+    "check-opcodes": "bash scripts/check-opcodes.sh",
+    "deploy:testnet": "bash scripts/deploy-testnet.sh broadcast",
+    "deploy:testnet:simulate": "bash scripts/deploy-testnet.sh simulate"
+  }
+}

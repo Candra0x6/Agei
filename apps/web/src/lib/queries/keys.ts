@@ -1,0 +1,28 @@
+import type { AnalyticsRange, ListExecutionsFilters } from "@/lib/contracts";
+
+export const queryKeys = {
+  session: ["session"] as const,
+  components: ["components"] as const,
+  integrations: ["integrations"] as const,
+  actions: ["actions"] as const,
+  action: (id: string) => ["action", id] as const,
+  secrets: ["secrets"] as const,
+  versions: (actionId: string) => ["versions", actionId] as const,
+  agents: ["agents"] as const,
+  agentPermissionsRoot: ["agent-permissions"] as const,
+  agentPermissions: (id: string) => ["agent-permissions", id] as const,
+  approvalsRoot: ["approvals"] as const,
+  approvals: (status: "pending" | "all") => ["approvals", status] as const,
+  executionsRoot: ["executions"] as const,
+  executions: (filters: Omit<ListExecutionsFilters, "cursor">) => ["executions", filters] as const,
+  execution: (id: string) => ["execution", id] as const,
+  analytics: (args: { actionId?: string; range: AnalyticsRange }) => ["analytics", args] as const,
+  allowanceRoot: ["allowance"] as const,
+  allowance: (owner: string, token: string) => ["allowance", owner, token] as const,
+  grantRoot: ["grant"] as const,
+  grant: (args: { owner: string; agent: string; token: string }) => ["grant", args] as const,
+  balances: (address: string) => ["balances", address] as const,
+  balancesRoot: ["balances"] as const,
+  swapQuote: (amountInAtomic: string, slippageBps: number) => ["swap-quote", amountInAtomic, slippageBps] as const,
+  blockNumber: ["blockNumber"] as const,
+};

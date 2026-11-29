@@ -1,0 +1,19 @@
+:root:has([data-paper-theme="studio"]) {
+  --surface: var(--ln-paper);
+  --surface-raised: var(--ln-paper-raised);
+  --surface-sunken: var(--ln-paper-sunken);
+  --hairline: var(--ln-gold-soft);
+  --hairline-strong: var(--ln-gold-line);
+  --ink-3: var(--ln-ink-3);
+  --scrim: rgb(56 38 14 / 0.46);
+  --ok-wash: rgb(31 111 63 / 0.1);
+  --bad-wash: rgb(163 33 33 / 0.08);
+  --ledger-ink-strong: rgb(111 80 22 / 0.34);
+  --ledger-ink-medium: rgb(111 80 22 / 0.28);
+  --ledger-ink-soft: rgb(111 80 22 / 0.15);
+  --ledger-ink-faint: rgb(111 80 22 / 0.07);
+  --ledger-ink-hot: rgb(111 80 22 / 0.4);
+  --studio-wire: #9a762a;
+  --studio-wire-ink: var(--ln-gold-ink);
+  --studio-field-line: color-mix(in srgb, var(--ln-gold-ink) 70%, transparent);
+}
