@@ -5,6 +5,7 @@ import Link from "next/link";
 import { type KeyboardEvent, useState } from "react";
 import { Wordmark } from "@/components/brand/wordmark";
 import { Button } from "@/components/ui/button";
+import { useSession } from "@/lib/hooks";
 import { StudioActionsMenu } from "./studio-actions-menu";
 import { useStudioStore } from "./studio-store";
 import { useStudioController } from "./use-studio-controller";
@@ -55,12 +56,13 @@ function ActionName() {
 export function StudioTopBar() {
   const controller = useStudioController();
   const running = useStudioStore((state) => state.runPanel.kind === "running");
+  const signedIn = useSession().address !== null;
 
   return (
     <header className="qas-float qas-ornate qas-ornate-pill pointer-events-auto fixed inset-x-3 top-3 z-40 mx-auto flex h-14 max-w-[1280px] items-center gap-2 rounded-pill pl-3 pr-2.5 motion-safe:animate-pop-in">
       <Link
-        href="/"
-        aria-label="Back to the landing page"
+        href={signedIn ? "/monitor" : "/"}
+        aria-label={signedIn ? "Back to Monitor" : "Back to the landing page"}
         className="inline-flex size-9 items-center justify-center rounded-pill text-ink-2 transition-colors duration-200 hover:bg-hairline hover:text-ink"
       >
         <ChevronLeft aria-hidden="true" className="size-4" />

@@ -1146,9 +1146,13 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font: 700 18px/1 var(--sans);
-  letter-spacing: -0.06em;
   color: var(--ink);
+}
+
+.ln-footer-logo {
+  display: block;
+  width: auto;
+  height: 36px;
 }
 
 .ln-footer-links {

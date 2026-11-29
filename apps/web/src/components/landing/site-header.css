@@ -63,15 +63,18 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font: 700 25px/28px var(--sans);
-  letter-spacing: -0.065em;
   color: var(--ink);
-  white-space: pre;
-  transition: font-size 0.45s var(--ease-out-soft);
 }
 
-.ln-hd[data-state="float"] .ln-hd-mark {
-  font-size: 18px;
+.ln-hd-logo {
+  display: block;
+  width: auto;
+  height: 44px;
+  transition: height 0.45s var(--ease-out-soft);
+}
+
+.ln-hd[data-state="float"] .ln-hd-logo {
+  height: 32px;
 }
 
 .ln-hd-links {
@@ -240,16 +243,16 @@
     padding: 0 18px;
   }
 
-  .ln-hd-mark {
-    font-size: 20px;
+  .ln-hd-logo {
+    height: 38px;
   }
 
   .ln-hd[data-state="float"] .ln-hd-in {
     padding: 0 6px 0 18px;
   }
 
-  .ln-hd[data-state="float"] .ln-hd-mark {
-    font-size: 17px;
+  .ln-hd[data-state="float"] .ln-hd-logo {
+    height: 30px;
   }
 
   .ln-hd-pill {

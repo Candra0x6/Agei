@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { gsap, ScrollTrigger, useGSAP } from "./motion/gsap";
 import { MOTION_OK } from "./motion/config";
@@ -78,7 +79,7 @@ export function SiteHeader() {
       <header ref={headerRef} className="ln-hd" data-state={floating ? "float" : "top"}>
         <div className="ln-hd-in">
           <Link href="/" className="ln-hd-mark" aria-label="Agei home">
-            Agei
+            <Image src="/brand/logo.webp" alt="" width={42} height={44} unoptimized priority className="ln-hd-logo" />
           </Link>
 
           <nav aria-label="Primary" className="ln-hd-links ln-hd-links-top" inert={floating}>

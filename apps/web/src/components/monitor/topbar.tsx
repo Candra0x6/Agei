@@ -120,11 +120,13 @@ export function MonitorTopBar({ session, onConnect }: TopBarProps) {
     <header className="sticky top-0 z-40 border-b border-hairline bg-bg/95 backdrop-blur-sm">
       <div className="mx-auto flex h-[var(--shell-nav-height)] w-full max-w-[1200px] items-center gap-3 px-4 sm:px-6">
         <Link
-          href="/"
-          aria-label="Back to Agei home"
-          className="-ml-1 inline-flex min-h-9 items-center gap-2 rounded-pill pr-2 text-ink-2 transition-colors duration-200 hover:text-ink"
+          href={session.address ? "/studio" : "/"}
+          aria-label={session.address ? "Back to Studio" : "Back to the landing page"}
+          className="-ml-1 inline-flex size-9 items-center justify-center rounded-pill text-ink-2 transition-colors duration-200 hover:bg-hairline hover:text-ink"
         >
-          <ArrowLeft aria-hidden="true" className="hidden size-4 sm:block" />
+          <ArrowLeft aria-hidden="true" className="size-4" />
+        </Link>
+        <Link href="/" aria-label="Agei home" className="inline-flex min-h-9 items-center rounded-pill">
           <WordmarkMark size="sm" showSuffix={false} />
         </Link>
         <span className="eyebrow hidden sm:inline">Monitor</span>
