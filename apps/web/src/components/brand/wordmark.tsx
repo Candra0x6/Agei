@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { BRAND } from "@/lib/brand";
 import { cn } from "@/lib/utils/cn";
@@ -10,10 +11,12 @@ export type WordmarkProps = {
   "aria-label"?: string;
 };
 
+const LOGO_ASPECT = 487 / 512;
+
 const SIZES = {
-  sm: { word: "text-[20px] leading-6", suffix: "text-label" },
-  md: { word: "text-[25px] leading-7", suffix: "text-label" },
-  lg: { word: "text-[34px] leading-10", suffix: "text-[12px]" },
+  sm: { height: 36, suffix: "text-label" },
+  md: { height: 44, suffix: "text-label" },
+  lg: { height: 60, suffix: "text-[12px]" },
 } as const;
 
 export function WordmarkMark({
@@ -23,13 +26,17 @@ export function WordmarkMark({
 }: Pick<WordmarkProps, "size" | "showSuffix" | "className">) {
   const scale = SIZES[size];
   return (
-    <span className={cn("inline-flex items-baseline gap-2 whitespace-nowrap", className)}>
-      <span
-        className={cn("font-sans font-bold tracking-[-0.065em] text-ink", scale.word)}
-        style={{ fontWeight: 700 }}
-      >
-        {BRAND.wordmark}
-      </span>
+    <span className={cn("inline-flex items-center gap-2 whitespace-nowrap", className)}>
+      <Image
+        src="/brand/logo.webp"
+        alt={BRAND.name}
+        width={Math.round(scale.height * LOGO_ASPECT)}
+        height={scale.height}
+        unoptimized
+        priority
+        className="block w-auto select-none"
+        style={{ height: scale.height }}
+      />
       {showSuffix ? (
         <span className={cn("font-mono uppercase tracking-[0.04em] text-ink-3", scale.suffix)}>
           {BRAND.suffix}
